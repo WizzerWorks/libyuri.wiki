@@ -2,9 +2,9 @@ Welcome to the WizzerWorks fork of libyuri.
 
 This fork will be used to test the libyuri work being done on the Raspberry Pi for the Dicaffeine project.
 
-# NDK SDK
+# NDI SDK
 
-The NDK SDK must be obtained from [the NDI web site](https://ndi.video/for-developers/ndi-sdk/) in order to build and test this project.
+The NDI SDK must be obtained from [the NDI web site](https://ndi.video/for-developers/ndi-sdk/) in order to build and test this project.
 
 # Dicaffeine
 
